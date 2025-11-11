@@ -1,0 +1,138 @@
+.product-detail-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.back-button {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 30px;
+    transition: background 0.2s;
+}
+
+.back-button:hover {
+    background: #2980b9;
+}
+
+.product-detail {
+    display: flex;
+    gap: 40px;
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.product-detail-image-container {
+    flex: 0 0 400px;
+    height: 500px;
+    background: #f8f8f8;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.product-detail-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 20px;
+}
+
+.product-detail-info {
+    flex: 1;
+}
+
+.product-detail-title {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+    line-height: 1.4;
+}
+
+.product-detail-price {
+    font-size: 36px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.product-detail-description {
+    margin-top: 30px;
+    padding-top: 30px;
+    border-top: 1px solid #eee;
+}
+
+.product-detail-description h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.product-detail-description p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #666;
+}
+
+.product-detail-meta {
+    margin-top: 30px;
+    padding-top: 30px;
+    border-top: 1px solid #eee;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.meta-item {
+    display: flex;
+    gap: 10px;
+}
+
+.meta-label {
+    font-weight: 600;
+    color: #333;
+}
+
+.meta-value {
+    color: #666;
+    text-transform: capitalize;
+}
+
+.loading,
+.error {
+    text-align: center;
+    padding: 50px;
+    font-size: 18px;
+    color: #666;
+}
+
+.error-container {
+    max-width: 600px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.error {
+    color: #e74c3c;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+    .product-detail {
+        flex-direction: column;
+    }
+
+    .product-detail-image-container {
+        flex: 0 0 auto;
+        height: 300px;
+    }
+}
