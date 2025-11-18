@@ -1,0 +1,170 @@
+.image-processor-container {
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #2d2d2d;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.image-processor-container h2 {
+    text-align: center;
+    color: #e0e0e0;
+    margin-bottom: 20px;
+}
+
+.file-upload-section {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.file-upload-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #4a9eff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+    border: none;
+}
+
+.file-upload-btn:hover {
+    background: #3a8eef;
+}
+
+.reset-btn {
+    padding: 12px 24px;
+    background: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.reset-btn:hover {
+    background: #5a6268;
+}
+
+.image-controls {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    background: #1a1a1a;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.control-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.control-section h3 {
+    margin: 0 0 10px 0;
+    color: #e0e0e0;
+    font-size: 16px;
+    border-bottom: 2px solid #4a9eff;
+    padding-bottom: 5px;
+}
+
+.filter-select {
+    padding: 8px;
+    border: 1px solid #404040;
+    background: #2d2d2d;
+    color: #e0e0e0;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.slider-control {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.slider-control label {
+    font-size: 14px;
+    color: #b0b0b0;
+}
+
+.slider-control input[type="range"] {
+    width: 100%;
+    cursor: pointer;
+}
+
+.crop-btn {
+    padding: 10px 15px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.crop-btn:hover {
+    background: #218838;
+}
+
+.crop-btn.active {
+    background: #dc3545;
+}
+
+.apply-crop-btn {
+    padding: 10px 15px;
+    background: #17a2b8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.apply-crop-btn:hover {
+    background: #138496;
+}
+
+.save-btn {
+    padding: 12px 20px;
+    background: #ffc107;
+    color: #1a1a1a;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s;
+    margin-top: auto;
+}
+
+.save-btn:hover {
+    background: #e0a800;
+}
+
+.canvas-container {
+    display: flex;
+    justify-content: center;
+    background: #000;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.image-canvas {
+    max-width: 100%;
+    max-height: 600px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    background: #1a1a1a;
+}
